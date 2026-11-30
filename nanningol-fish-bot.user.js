@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         南宁Online · 自动钓鱼助手
 // @namespace    https://github.com/TANsk123
-// @version      1.0.0
+// @version      1.0.1
 // @description  南宁Online 江边钓鱼辅助：读取钓鱼界面相位，自动完成抛竿、扬竿、收线，带页内控制面板与收益统计
 // @match        https://nanningol.com/*
 // @match        https://www.nanningol.com/*
@@ -10,8 +10,8 @@
 // @license      MIT
 // @homepageURL  https://github.com/TANsk123/nanningol-fish-bot
 // @supportURL   https://github.com/TANsk123/nanningol-fish-bot/issues
-// @downloadURL  https://raw.githubusercontent.com/TANsk123/nanningol-fish-bot/main/nanningol-fish-bot.user.js
-// @updateURL    https://raw.githubusercontent.com/TANsk123/nanningol-fish-bot/main/nanningol-fish-bot.user.js
+// @downloadURL  https://cdn.jsdelivr.net/gh/TANsk123/nanningol-fish-bot@main/nanningol-fish-bot.user.js
+// @updateURL    https://cdn.jsdelivr.net/gh/TANsk123/nanningol-fish-bot@main/nanningol-fish-bot.user.js
 // ==/UserScript==
 
 /**
